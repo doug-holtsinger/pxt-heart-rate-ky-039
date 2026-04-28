@@ -1,0 +1,14 @@
+{
+  "name": "heart-rate-sensor",
+  "version": "0.0.1",
+  "description": "Heart Rate Sensor using KY-039",
+  "license": "MIT",
+  "dependencies": {
+    "core": "*"
+  },
+  "files": [
+    "main.ts",
+    "README.md"
+  ],
+  "public": true
+}
